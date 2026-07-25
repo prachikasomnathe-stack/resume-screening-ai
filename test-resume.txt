@@ -1,0 +1,17 @@
+John Doe
+johndoe@example.com
+555-1234
+
+Summary
+Experienced Software Engineer with a passion for building scalable web applications.
+
+Experience
+Software Engineer at Tech Corp (2020 - Present)
+- Developed and maintained web applications using React and Node.js.
+- Improved application performance by 20%.
+
+Education
+Bachelor of Science in Computer Science, State University, 2019
+
+Skills
+React, Node.js, JavaScript, HTML, CSS, SQL, Git

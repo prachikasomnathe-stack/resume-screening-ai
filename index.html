@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Best Practices -->
+    <title>TalentScan AI | Intelligent Hiring. Smarter Decisions.</title>
+    <meta name="description" content="TalentScan AI is a premium, enterprise-grade SaaS platform for AI resume screening. Parse documents, assess skills compatibility, and run side-by-side candidate comparisons." />
+    <meta name="keywords" content="TalentScan AI, Resume Screener, AI Hiring, Recruiter Dashboard, Candidate Ranking, Supabase, OpenAI, HR Automation" />
+    <meta name="author" content="TalentScan AI" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="TalentScan AI | Intelligent Hiring. Smarter Decisions." />
+    <meta property="og:description" content="TalentScan AI is a premium, enterprise-grade SaaS platform for AI resume screening. Parse documents, assess skills compatibility, and run side-by-side candidate comparisons." />
+    <meta property="og:image" content="/og-image.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="TalentScan AI | Intelligent Hiring. Smarter Decisions." />
+    <meta property="twitter:description" content="TalentScan AI is a premium, enterprise-grade SaaS platform for AI resume screening. Parse documents, assess skills compatibility, and run side-by-side candidate comparisons." />
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- PDF.js Client-Side Text Extraction Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script>
+      if (window['pdfjs-dist/build/pdf']) {
+        window.pdfjsLib = window['pdfjs-dist/build/pdf'];
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';
+      }
+    </script>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,498 @@
+﻿
+  ! eslint(no-unused-vars): Variable 'navigate' is declared but never used. Unused variables should start with a '_'.
+   ,-[src/pages/ForgotPassword.jsx:7:9]
+ 6 | export const ForgotPassword = () => {
+ 7 |   const navigate = useNavigate();
+   :         ^^^^|^^^
+   :             `-- 'navigate' is declared here
+ 8 |   const { resetPassword, addToast } = useApp();
+   `----
+  help: Consider removing this declaration.
+
+  ! eslint(no-unused-vars): Identifier 'FileText' is imported but never used.
+   ,-[src/pages/ResumeScreening.jsx:5:3]
+ 4 |   Upload, 
+ 5 |   FileText, 
+   :   ^^^^|^^^
+   :       `-- 'FileText' is imported here
+ 6 |   Sparkles, 
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'ExternalLink' is imported but never used.
+    ,-[src/pages/ResumeScreening.jsx:12:3]
+ 11 |   Download,
+ 12 |   ExternalLink,
+    :   ^^^^^^|^^^^^
+    :         `-- 'ExternalLink' is imported here
+ 13 |   ChevronRight,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Award' is imported but never used.
+    ,-[src/pages/ResumeScreening.jsx:15:3]
+ 14 |   Layers,
+ 15 |   Award,
+    :   ^^|^^
+    :     `-- 'Award' is imported here
+ 16 |   RefreshCw
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'PieChart' is imported but never used.
+    ,-[src/pages/DashboardOverview.jsx:13:3]
+ 12 |   Cell, 
+ 13 |   PieChart, 
+    :   ^^^^|^^^
+    :       `-- 'PieChart' is imported here
+ 14 |   Pie 
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Pie' is imported but never used.
+    ,-[src/pages/DashboardOverview.jsx:14:3]
+ 13 |   PieChart, 
+ 14 |   Pie 
+    :   ^|^
+    :    `-- 'Pie' is imported here
+ 15 | } from 'recharts';
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Variable 'jobs' is declared but never used. Unused variables should start with a '_'.
+    ,-[src/pages/DashboardOverview.jsx:36:5]
+ 35 |     currentUser, 
+ 36 |     jobs, 
+    :     ^^|^
+    :       `-- 'jobs' is declared here
+ 37 |     candidates, 
+    `----
+  help: Consider removing this declaration.
+
+  ! eslint(no-unused-vars): Variable 'hires' is declared but never used. Unused variables should start with a '_'.
+    ,-[src/pages/DashboardOverview.jsx:54:11]
+ 53 | 
+ 54 |     const hires = candidates.filter(c => 
+    :           ^^|^^
+    :             `-- 'hires' is declared here
+ 55 |       c.applications?.some(a => a.suitability_rating === 'Strong Hire' || a.suitability_rating === 'Hire')
+    `----
+  help: Consider removing this declaration.
+
+  x react-hooks(rules-of-hooks): React Hook "useMemo" is called conditionally. React Hooks must be called in the exact same order in every component render.
+    ,-[src/pages/DashboardOverview.jsx:85:23]
+ 84 | 
+ 85 |   const recentCands = useMemo(() => candidates.slice(0, 5), [candidates]);
+    :                       ^^^^^^^^^^^^^^^^^^^^^^^^^|^^^^^^^^^^^^^^^^^^^^^^^^^
+    :                                                `-- This Hook call is not reachable on every render path.
+ 86 |   const recentLogs = useMemo(() => activityLogs.slice(0, 5), [activityLogs]);
+    `----
+  help: Move the Hook call before the condition, or call it unconditionally and branch inside the Hook/effect instead.
+
+  x react-hooks(rules-of-hooks): React Hook "useMemo" is called conditionally. React Hooks must be called in the exact same order in every component render.
+    ,-[src/pages/DashboardOverview.jsx:86:22]
+ 85 |   const recentCands = useMemo(() => candidates.slice(0, 5), [candidates]);
+ 86 |   const recentLogs = useMemo(() => activityLogs.slice(0, 5), [activityLogs]);
+    :                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^|^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    :                                                 `-- This Hook call is not reachable on every render path.
+ 87 | 
+    `----
+  help: Move the Hook call before the condition, or call it unconditionally and branch inside the Hook/effect instead.
+
+  ! eslint(no-unused-vars): Identifier 'Check' is imported but never used.
+   ,-[src/pages/Settings.jsx:7:3]
+ 6 |   Database, 
+ 7 |   Check, 
+   :   ^^|^^
+   :     `-- 'Check' is imported here
+ 8 |   Sparkles,
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Sparkles' is imported but never used.
+   ,-[src/pages/Settings.jsx:8:3]
+ 7 |   Check, 
+ 8 |   Sparkles,
+   :   ^^^^|^^^
+   :       `-- 'Sparkles' is imported here
+ 9 |   Clipboard,
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'ShieldAlert' is imported but never used.
+    ,-[src/pages/Settings.jsx:10:3]
+  9 |   Clipboard,
+ 10 |   ShieldAlert
+    :   ^^^^^|^^^^^
+    :        `-- 'ShieldAlert' is imported here
+ 11 | } from 'lucide-react';
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'CheckCircle' is imported but never used.
+   ,-[src/pages/Reports.jsx:8:3]
+ 7 |   BarChart2, 
+ 8 |   CheckCircle,
+   :   ^^^^^|^^^^^
+   :        `-- 'CheckCircle' is imported here
+ 9 |   Sparkles,
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Sparkles' is imported but never used.
+    ,-[src/pages/Reports.jsx:9:3]
+  8 |   CheckCircle,
+  9 |   Sparkles,
+    :   ^^^^|^^^
+    :       `-- 'Sparkles' is imported here
+ 10 |   Award
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Award' is imported but never used.
+    ,-[src/pages/Reports.jsx:10:3]
+  9 |   Sparkles,
+ 10 |   Award
+    :   ^^|^^
+    :     `-- 'Award' is imported here
+ 11 | } from 'lucide-react';
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Variable 'interviews' is declared but never used. Unused variables should start with a '_'.
+    ,-[src/pages/Reports.jsx:15:29]
+ 14 | export const Reports = () => {
+ 15 |   const { candidates, jobs, interviews, addToast } = useApp();
+    :                             ^^^^^|^^^^
+    :                                  `-- 'interviews' is declared here
+ 16 | 
+    `----
+  help: Consider removing this declaration.
+
+  ! eslint(no-unused-vars): Variable 'data' is declared but never used. Unused variables should start with a '_'.
+     ,-[src/services/db.js:118:11]
+ 117 |   
+ 118 |   const { data, error } = await supabase.storage
+     :           ^^|^
+     :             `-- 'data' is declared here
+ 119 |     .from('resumes')
+     `----
+  help: Consider removing this declaration.
+
+  ! eslint(no-unused-vars): Identifier 'Award' is imported but never used.
+    ,-[src/pages/CandidateProfile.jsx:9:3]
+  8 |   Briefcase, 
+  9 |   Award, 
+    :   ^^|^^
+    :     `-- 'Award' is imported here
+ 10 |   Send, 
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'User' is imported but never used.
+    ,-[src/pages/CandidateProfile.jsx:14:3]
+ 13 |   Printer, 
+ 14 |   User, 
+    :   ^^|^
+    :     `-- 'User' is imported here
+ 15 |   Sparkles,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Clock' is imported but never used.
+    ,-[src/pages/CandidateProfile.jsx:18:3]
+ 17 |   Bookmark,
+ 18 |   Clock,
+    :   ^^|^^
+    :     `-- 'Clock' is imported here
+ 19 |   ExternalLink,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'ExternalLink' is imported but never used.
+    ,-[src/pages/CandidateProfile.jsx:19:3]
+ 18 |   Clock,
+ 19 |   ExternalLink,
+    :   ^^^^^^|^^^^^
+    :         `-- 'ExternalLink' is imported here
+ 20 |   ChevronRight,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'ChevronRight' is imported but never used.
+    ,-[src/pages/CandidateProfile.jsx:20:3]
+ 19 |   ExternalLink,
+ 20 |   ChevronRight,
+    :   ^^^^^^|^^^^^
+    :         `-- 'ChevronRight' is imported here
+ 21 |   Plus
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Catch parameter 'err' is caught but never used.
+    ,-[src/pages/CandidateProfile.jsx:88:14]
+ 87 |       setChatHistory(prev => [...prev, { sender: 'assistant', text: reply }]);
+ 88 |     } catch (err) {
+    :              ^|^
+    :               `-- 'err' is declared here
+ 89 |       addToast('AI response failed.', 'error');
+    `----
+  help: Consider handling this error.
+
+  ! react-hooks(exhaustive-deps): React Hook useEffect has a missing dependency: 'loadDetails'
+    ,-[src/pages/CandidateProfile.jsx:74:6]
+ 72 |   useEffect(() => {
+ 73 |     loadDetails();
+    :     ^^^^^|^^^^^
+    :          `-- useEffect uses `loadDetails` here
+ 74 |   }, [id]);
+    :      ^^^^
+ 75 | 
+    `----
+  help: Either include it or remove the dependency array.
+
+  ! eslint(no-unused-vars): Identifier 'UserCheck' is imported but never used.
+    ,-[src/components/DashboardLayout.jsx:17:3]
+ 16 |   Database, 
+ 17 |   UserCheck,
+    :   ^^^^|^^^^
+    :       `-- 'UserCheck' is imported here
+ 18 |   CheckCheck
+    `----
+  help: Consider removing this import.
+
+  ! react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.
+   ,-[src/context/DatabaseContext.jsx:6:41]
+ 5 | 
+ 6 | export { AppContext as DatabaseContext, useApp as useDatabase } from './AppContext';
+   :                                         ^^^^^^
+   `----
+
+  ! eslint(no-unused-vars): Identifier 'Sparkles' is imported but never used.
+   ,-[src/pages/CandidateComparison.jsx:5:3]
+ 4 |   Users, 
+ 5 |   Sparkles, 
+   :   ^^^^|^^^
+   :       `-- 'Sparkles' is imported here
+ 6 |   CheckCircle, 
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'CheckCircle' is imported but never used.
+   ,-[src/pages/CandidateComparison.jsx:6:3]
+ 5 |   Sparkles, 
+ 6 |   CheckCircle, 
+   :   ^^^^^|^^^^^
+   :        `-- 'CheckCircle' is imported here
+ 7 |   XCircle, 
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'XCircle' is imported but never used.
+   ,-[src/pages/CandidateComparison.jsx:7:3]
+ 6 |   CheckCircle, 
+ 7 |   XCircle, 
+   :   ^^^|^^^
+   :      `-- 'XCircle' is imported here
+ 8 |   ArrowRight,
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'ArrowRight' is imported but never used.
+   ,-[src/pages/CandidateComparison.jsx:8:3]
+ 7 |   XCircle, 
+ 8 |   ArrowRight,
+   :   ^^^^^|^^^^
+   :        `-- 'ArrowRight' is imported here
+ 9 |   UserCheck,
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'UserCheck' is imported but never used.
+    ,-[src/pages/CandidateComparison.jsx:9:3]
+  8 |   ArrowRight,
+  9 |   UserCheck,
+    :   ^^^^|^^^^
+    :       `-- 'UserCheck' is imported here
+ 10 |   GitCompare,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Plus' is imported but never used.
+    ,-[src/pages/CandidateComparison.jsx:11:3]
+ 10 |   GitCompare,
+ 11 |   Plus
+    :   ^^|^
+    :     `-- 'Plus' is imported here
+ 12 | } from 'lucide-react';
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Zap' is imported but never used.
+    ,-[src/pages/LandingPage.jsx:11:3]
+ 10 |   MessageSquare, 
+ 11 |   Zap, 
+    :   ^|^
+    :    `-- 'Zap' is imported here
+ 12 |   Shield, 
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Shield' is imported but never used.
+    ,-[src/pages/LandingPage.jsx:12:3]
+ 11 |   Zap, 
+ 12 |   Shield, 
+    :   ^^^|^^
+    :      `-- 'Shield' is imported here
+ 13 |   Users, 
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'Users' is imported but never used.
+    ,-[src/pages/LandingPage.jsx:13:3]
+ 12 |   Shield, 
+ 13 |   Users, 
+    :   ^^|^^
+    :     `-- 'Users' is imported here
+ 14 |   Cpu,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'AlertTriangle' is imported but never used.
+   ,-[src/components/DatabaseErrorScreen.jsx:2:57]
+ 1 | import React, { useState } from 'react';
+ 2 | import { Database, ServerCrash, Copy, Check, RefreshCw, AlertTriangle, FileCode } from 'lucide-react';
+   :                                                         ^^^^^^|^^^^^^
+   :                                                               `-- 'AlertTriangle' is imported here
+ 3 | 
+   `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'SlidersHorizontal' is imported but never used.
+    ,-[src/pages/JobManagement.jsx:9:3]
+  8 |   Users, 
+  9 |   SlidersHorizontal, 
+    :   ^^^^^^^^|^^^^^^^^
+    :           `-- 'SlidersHorizontal' is imported here
+ 10 |   Trash2, 
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'FileCheck' is imported but never used.
+    ,-[src/pages/JobManagement.jsx:13:3]
+ 12 |   Archive, 
+ 13 |   FileCheck,
+    :   ^^^^|^^^^
+    :       `-- 'FileCheck' is imported here
+ 14 |   CheckCircle,
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'CheckCircle' is imported but never used.
+    ,-[src/pages/JobManagement.jsx:14:3]
+ 13 |   FileCheck,
+ 14 |   CheckCircle,
+    :   ^^^^^|^^^^^
+    :        `-- 'CheckCircle' is imported here
+ 15 |   X
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Identifier 'getCandidateDetails' is imported but never used.
+    ,-[src/context/AppContext.jsx:18:3]
+ 17 |   getCandidatesWithApplications, 
+ 18 |   getCandidateDetails, 
+    :   ^^^^^^^^^|^^^^^^^^^
+    :            `-- 'getCandidateDetails' is imported here
+ 19 |   addCandidateAndApplication, 
+    `----
+  help: Consider removing this import.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:338:14]
+ 337 |       addToast('Successfully signed out.', 'info');
+ 338 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 339 |       addToast('Error logging out.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:375:14]
+ 374 |       return res;
+ 375 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 376 |       addToast('Failed to create job.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:387:14]
+ 386 |       return res;
+ 387 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 388 |       addToast('Failed to update job.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:398:14]
+ 397 |       refreshDatabase();
+ 398 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 399 |       addToast('Failed to delete job.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:421:14]
+ 420 |       refreshDatabase();
+ 421 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 422 |       addToast('Failed to update application status.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:432:14]
+ 431 |       refreshDatabase();
+ 432 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 433 |       addToast('Failed to remove candidate.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Catch parameter 'e' is caught but never used.
+     ,-[src/context/AppContext.jsx:445:14]
+ 444 |       return res;
+ 445 |     } catch (e) {
+     :              |
+     :              `-- 'e' is declared here
+ 446 |       addToast('Failed to schedule interview.', 'error');
+     `----
+  help: Consider handling this error.
+
+  ! react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.
+     ,-[src/context/AppContext.jsx:536:14]
+ 535 | 
+ 536 | export const useApp = () => useContext(AppContext);
+     :              ^^^^^^
+     `----
+
+  ! eslint(no-unsafe-finally): Unsafe `finally` block.
+     ,-[src/context/AppContext.jsx:163:28]
+ 162 |     } finally {
+ 163 |       if (signal?.aborted) return;
+     :                            ^^^^^^^
+ 164 |       setDbLoading(false);
+     `----
+  help: Control flow inside `try` or `catch` blocks will be overwritten by this statement.
+
+Found 48 warnings and 2 errors.
+Finished in 73ms on 23 files with 91 rules using 4 threads.
